@@ -393,13 +393,7 @@ export default function RecruiterProfile({ onClose }) {
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
-                { 
-                  label: 'Work Permit', 
-                  icon: '🛂',
-                  desc: 'OPT Status & Work Authorization',
-                  bg: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-                  details: 'Valid H1B sponsorship & OPT'
-                },
+    
                 { 
                   label: 'Skills', 
                   icon: '⚡',
